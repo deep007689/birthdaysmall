@@ -1,0 +1,66 @@
+/* fonts included in pages - this file assumes Playfair + Montserrat + Dancing Script available */
+
+:root{
+  --bg1:#060608; --bg2:#0f0f10;
+  --gold1:#f2c94c; --gold2:#f7b267; --muted:rgba(255,255,255,0.7);
+  --glass:rgba(255,255,255,0.03); --container:1120px;
+}
+*{box-sizing:border-box} html,body{height:100%;margin:0;font-family:Montserrat,system-ui,sans-serif;background: radial-gradient(1200px 600px at 10% 10%, rgba(214,168,74,0.02), transparent), linear-gradient(180deg,var(--bg1),var(--bg2)); color:#fff;-webkit-font-smoothing:antialiased;}
+a{color:inherit}
+
+/* header */
+.site-header{ max-width:var(--container); margin:14px auto; display:flex; align-items:center; justify-content:space-between; padding:10px 20px; position:sticky; top:12px; z-index:40; }
+.brand{ display:flex; gap:12px; align-items:center }
+.logo{ width:54px;height:54px;border-radius:10px;background:linear-gradient(135deg,var(--gold1),var(--gold2)); display:flex; align-items:center; justify-content:center; color:#000; font-family:'Playfair Display'; font-weight:700 }
+.brand-text .title{ font-family:'Playfair Display'; font-size:16px } .brand-text .tag{ color:var(--muted); font-size:12px }
+
+/* nav */
+.top-nav{ display:flex; gap:10px; align-items:center } .top-nav a{ color:var(--muted); text-decoration:none; padding:8px 12px; border-radius:10px; transition:all .22s } .top-nav a.active, .top-nav a:hover{ color:#0b0b0b; background:linear-gradient(90deg,var(--gold1),var(--gold2)); transform:translateY(-4px) }
+
+/* container */
+.container{ max-width:var(--container); margin:0 auto; padding:28px 20px 80px }
+
+/* intro overlay */
+.intro-overlay{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(3,3,3,0.95); z-index:9999; text-align:center } .series-tag{ color:var(--muted); letter-spacing:2px; font-weight:600; margin-bottom:8px } .series-title{ font-family:'Playfair Display'; font-size:40px; margin:0; background:linear-gradient(90deg,var(--gold1),var(--gold2)); -webkit-background-clip:text; color:transparent } .series-sub{ color:var(--muted); margin-top:8px } .intro-cta{ margin-top:18px; display:flex; gap:12px; justify-content:center }
+
+/* hero / poster */
+.hero-card{ display:flex; gap:20px; align-items:center } .hero-left{ flex:1 } .hero-right{ width:420px } .poster-large img{ width:100%; border-radius:12px; box-shadow:0 24px 80px rgba(0,0,0,0.7) } .lead{ color:var(--muted); margin-top:8px } .quote{ font-style:italic; color:var(--muted); margin-top:14px }
+
+/* episodes grid */
+.episodes-grid{ margin-top:28px; display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:18px }
+.episode-card{ background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:10px; overflow:hidden; box-shadow:0 16px 40px rgba(0,0,0,0.6); display:flex; flex-direction:column }
+.episode-card img{ width:100%; height:320px; object-fit:cover }
+.episode-meta{ padding:12px } .ep-title{ font-weight:700 } .ep-desc{ color:var(--muted); margin:8px 0 12px }
+.ep-actions{ display:flex; gap:8px; align-items:center }
+
+/* buttons */
+.btn{ padding:8px 12px; border-radius:8px; border:1px solid rgba(255,255,255,0.05); background:transparent; color:var(--gold1); font-weight:700; cursor:pointer }
+.btn.primary{ background:linear-gradient(90deg,var(--gold1),var(--gold2)); color:#0b0b0b; border:none; box-shadow:0 12px 40px rgba(214,168,74,0.12) }
+.btn.mini{ padding:6px 8px; font-size:13px }
+
+/* modal trailer */
+.modal{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(0,0,0,0.88); z-index:9999; opacity:0; visibility:hidden; transition: all .2s }
+.modal.open{ opacity:1; visibility:visible } .modal-inner{ max-width:780px; padding:28px; text-align:center } .trailer-text{ font-size:18px; color:var(--muted); margin-bottom:12px }
+
+/* cinematic episode pages */
+.episode-page .cinematic{ display:flex; flex-direction:column; gap:18px } .ep-hero{ display:flex; gap:18px; align-items:center } .ep-poster img{ width:340px; border-radius:12px } .ep-text h1{ font-family:'Playfair Display'; margin-top:0 } .narration p{ color:var(--muted); line-height:1.6 }
+
+/* scenes and timeline */
+.card{ background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:18px; border-radius:12px; box-shadow:0 12px 36px rgba(0,0,0,0.6) }
+.ep-scenes ol{ margin-left:18px; color:var(--muted) }
+
+/* gallery / letter styling used across pages */
+.gallery-grid{ display:grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:14px } .card-img img{ width:100%; height:220px; object-fit:cover; border-radius:10px }
+
+/* footer */
+.site-footer{ text-align:center; color:var(--muted); padding:22px 10px }
+
+/* particles (background shimmer) */
+#particles{ position:fixed; inset:0; pointer-events:none; z-index:1; overflow:hidden }
+
+/* responsive */
+@media (max-width:980px){ .hero-card{ flex-direction:column } .ep-poster img{ width:100%; } .episode-card img{ height:220px } .poster-large{ width:100% } }
+@media (max-width:520px){ .series-title{ font-size:28px } .logo{ width:44px; height:44px } .ep-poster img{ width:100% } .episodes-grid{ gap:12px } }
+
+
+

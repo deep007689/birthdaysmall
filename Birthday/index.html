@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DEEPU: The Golden Chapter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;800&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- cinematic intro overlay -->
+  <div id="netflixIntro" class="intro-overlay">
+    <div class="intro-content">
+      <div class="series-tag">A BUBU Original</div>
+      <h1 class="series-title">DEEPU: The Golden Chapter </h1>
+      <p class="series-sub">Romantic Drama — a short film in five episodes</p>
+      <div class="intro-cta">
+        <button id="enterBtn" class="btn primary">Play the series</button>
+        <button id="muteIntro" class="btn">🔈 Music</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- background particles -->
+  <div id="particles" aria-hidden="true"></div>
+
+  <!-- header -->
+  <header class="site-header">
+    <div class="brand"><div class="logo">B</div><div class="brand-text"><div class="title">DEEPU: The Golden Chapter</div><div class="tag">My Sunset Queen • a BUBU Story</div></div></div>
+    <nav class="top-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="episode1.html">Episode 1</a>
+      <a href="episode2.html">Episode 2</a>
+      <a href="episode3.html">Episode 3</a>
+      <a href="episode4.html">Episode 4</a>
+      <a href="episode5.html">Episode 5</a>
+    </nav>
+  </header>
+
+  <!-- audio (change source to your file in audio/) -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="audio/Warm-Memories-Emotional-Inspiring-Piano(chosic.com).mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- main content: poster grid -->
+  <main class="container">
+    <section class="hero-card">
+      <div class="hero-left">
+        <h2>Watch the story unfold</h2>
+        <p class="lead">A cinematic mini-series in five episodes — intimate, golden, and set at dusk. Told in my voice, for you.</p>
+        <p class="quote">“Every sunset feels incomplete without you.”</p>
+      </div>
+      <div class="hero-right poster-large">
+        <img src="Poster/ChatGPT Image Oct 29, 2025, 12_09_26 AM.png" alt="Series Poster" onerror="this.style.opacity=.06">
+      </div>
+    </section>
+
+    <section class="episodes-grid">
+      <!-- episode card template — replace poster images in /posters/ -->
+      <article class="episode-card">
+        <img src="Poster/EP1 Poster.jpg" alt="Episode 1 poster">
+        <div class="episode-meta">
+          <div class="ep-title">Episode 1 — The Beginning</div>
+          <div class="ep-desc">How we met — the small cafe and your laugh that changed everything.</div>
+          <div class="ep-actions">
+            <a class="btn" href="episode1.html">Play Episode 1</a>
+            <button class="btn mini" data-trailer="trailer1">▶ Trailer</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="episode-card">
+        <img src="Poster/EP2 Poster.jpg" alt="Episode 2 poster">
+        <div class="episode-meta">
+          <div class="ep-title">Episode 2 — The Journey</div>
+          <div class="ep-desc">We started saying 'we' — our first trip and quiet confessions.</div>
+          <div class="ep-actions">
+            <a class="btn" href="episode2.html">Play Episode 2</a>
+            <button class="btn mini" data-trailer="trailer2">▶ Trailer</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="episode-card">
+        <img src="Poster/EP3 Poster.jpg" alt="Episode 3 poster">
+        <div class="episode-meta">
+          <div class="ep-title">Episode 3 — The Magic Moments</div>
+          <div class="ep-desc">Little rituals that became everything.</div>
+          <div class="ep-actions">
+            <a class="btn" href="episode3.html">Play Episode 3</a>
+            <button class="btn mini" data-trailer="trailer3">▶ Trailer</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="episode-card">
+        <img src="Poster/EP4 Poster.jpg" alt="Episode 4 poster">
+        <div class="episode-meta">
+          <div class="ep-title">Episode 4 — The Promise</div>
+          <div class="ep-desc">Small vows and quiet promises to a bright future.</div>
+          <div class="ep-actions">
+            <a class="btn" href="episode4.html">Play Episode 4</a>
+            <button class="btn mini" data-trailer="trailer4">▶ Trailer</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="episode-card">
+        <img src="Poster/EP5 Poster.jpg" alt="Episode 5 poster">
+        <div class="episode-meta">
+          <div class="ep-title">Episode 5 — The Gift</div>
+          <div class="ep-desc">A surprise, a letter, and a golden evening for you.</div>
+          <div class="ep-actions">
+            <a class="btn" href="episode5.html">Play Episode 5</a>
+            <button class="btn mini" data-trailer="trailer5">▶ Trailer</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">A BUBU original — Made with love • <span id="yearIdx"></span></footer>
+
+  <!-- trailer modal -->
+  <div class="modal" id="trailerModal" aria-hidden="true">
+    <div class="modal-inner">
+      <div id="trailerText" class="trailer-text"></div>
+      <button id="closeTrailer" class="btn">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('yearIdx').innerText = new Date().getFullYear();</script>
+</body>
+</html>
+
+
